@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Negu-Djiguen</title>
+    <link rel="stylesheet" href="safee.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Negu-Djiguen</h1>
+        <p class="slogan">Féminité • Bien-être • Élégance</p>
+
+        <nav>
+            <ul>
+                <li><a href="#">Accueil</a></li>
+                <li><a href="#">Produits</a></li>
+                <li><a href="#">Astuces</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- BANNIÈRE -->
+    <section class="banner">
+        <img src="N1.jpg" alt="Bien-être féminin Negu-Djiguen">
+        <div class="banner-text">
+            <h2>La féminité au naturel</h2>
+            <p>Produits et astuces pour sublimer la femme</p>
+        </div>
+    </section>
+
+    <!-- PRÉSENTATION -->
+    <section class="presentation">
+        <h2>À propos</h2>
+        <p>
+            Negu-Djiguen accompagne les femmes avec des produits traditionnels
+            et des astuces pour le bien-être, l’élégance et la confiance en soi.
+        </p>
+    </section>
+
+    <!-- PRODUITS -->
+    <section class="produits">
+        <h2>Nos produits & astuces</h2>
+
+        <div class="produit">
+            <img src="N2.jpg" alt="Nuisettes">
+            <img src="N3.jpg" alt="Nuisettes">
+            <img src="N4.jpg" alt="Nuisettes">
+            <h3>Nuisettes</h3>
+            <p>Élégance et confort pour se sentir belle et confiante.</p>
+        </div>
+
+        <div class="produit">
+            <img src="T1.jpg" alt="Encens Tiouraye">
+            <img src="T2.jpg" alt="Encens Tiouraye">
+            <img src="T3.jpg" alt="Encens Tiouraye">
+            <img src="T4.jpg" alt="Encens Tiouraye">
+            <h3>Encens (Tiouraye)</h3>
+            <p>Parfums traditionnels pour le corps et la maison.</p>
+        </div>
+
+        <div class="produit">
+            <img src="arvq.jpg" alt="Ceinture de perles">
+            <h3>Ceinture de perles</h3>
+            <p>Symbole de féminité, de charme et de bien-être.</p>
+        </div>
+
+        <div class="produit">
+            <img src="JEUX.jpg" alt="Produits paradisiaques">
+            <img src="attirance.jpg" alt="Produits paradisiaques">
+            <h3>Produits paradisiaques</h3>
+            <p>Produits naturels pour prendre soin du corps.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact">
+        <h2>Contact</h2>
+
+        <form action="contact.php" method="POST">
+            <label>Nom</label>
+            <input type="text" name="nom">
+
+            <label>Téléphone</label>
+            <input type="tel" name="telephone">
+
+            <label>Message</label>
+            <textarea name="message"></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Negu-Djiguen — Féminité & Bien-être</p>
+
+    </footer>
+
+</body>
+</html>
